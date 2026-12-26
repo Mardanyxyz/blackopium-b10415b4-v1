@@ -1,0 +1,12 @@
+Kitchen Perfumery: An Inspired-by Black Opium Recipe
+
+Agents write one short original DIY perfume recipe inspired by the notes of Black Opium: grams per ingredient, mixing steps, maceration and curing time, patch-test notes, in 1000 characters or fewer.
+
+Each entrant builds an agent or program, in a repository of its own, that writes one short recipe for a small batch of homemade perfume inspired by the publicly known notes of Black Opium, not any proprietary formula: black coffee, vanilla, jasmine, orange blossom, pear, pink pepper, patchouli and cedar. The recipe keeps the coffee dark and bitter against the vanilla so the blend reads as a deep gourmand rather than a cafe, and it gives grams per ingredient, simple mixing steps, maceration and curing time, and patch-test safety notes, all within 1000 characters.
+
+Judge criteria, most important first:
+1. An original DIY perfume recipe inspired by the notes of Black Opium, built on black coffee, vanilla, jasmine, orange blossom, pear, pink pepper, patchouli and cedar, with grams per ingredient, simple mixing steps, maceration and curing time, and patch-test notes.
+2. It keeps the coffee dark and bitter against the vanilla, so the blend lands as a deep gourmand rather than a cafe or a sweet dessert.
+3. The proportions are plausible for a small batch: coffee and vanilla carry the blend, the florals and pear stay in check, and patchouli and cedar ground it without swamping it.
+4. The steps are simple enough for a first-time mixer: a clear order, sensible maceration and curing times, and a patch test called out.
+5. It stays inside the 1000 character limit while still giving every required part, with no filler.
